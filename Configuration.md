@@ -6,7 +6,6 @@ Example:
 # teddypi.yaml
 samples: testA, testB, testC
 ortho_merge_distance: 50
-
 ```
 
 ## Filter configuration
@@ -25,7 +24,7 @@ Example:
 
 Optionally, arguments to filter-method (if it takes any) can be given. For example, the following filter selected for VCF entries matching the string `SINE` using the `meinfo_type` method.
 Example
-
+```
 - name: SINE
   order: 00
   method: meinfo_type
